@@ -1,0 +1,873 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="20981" appversion="7.1.7" hassounds="0" start="node31">
+  <panorama id="node31">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node31/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3154158,-51.1618608,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipNJi6L377u-7ZtfkWckpYN8rPFd7YYd0jkO23xG!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node31" info="" latitude="-23.31541582" customnodeid="" longitude="-51.16186083" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="5.73198" pan="55.1047" target="$fwd" skinid="ht_node" url="{node32}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node32">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node32/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3153863,-51.1619069,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipMeoX1dJ8di7PWKNBdD9oqcABxGdNR7Sel8Bjuk!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node32" info="" latitude="-23.31538633" customnodeid="" longitude="-51.16190687" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="5.73198" pan="-124.895" target="$fwd" skinid="ht_node" url="{node31}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="8.3524" pan="46.0628" target="$fwd" skinid="ht_node" url="{node33}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node33">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node33/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3153342,-51.1619658,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipMIj6svhJAzHOxlV7X4bJFyVL0f-MZnc1mS-XEX!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node33" info="" latitude="-23.31533421" customnodeid="" longitude="-51.16196577" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="8.3524" pan="-133.937" target="$fwd" skinid="ht_node" url="{node32}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="12.7726" pan="-81.1763" target="$fwd" skinid="ht_node" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node1">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3153166,-51.1618422,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipPm4LZAWjK7_pdGdjCcK_s2fxvwKoMlgRG6Ia0S!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node1" info="" latitude="-23.31531659" customnodeid="" longitude="-51.16184217" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="12.7726" pan="98.8238" target="$fwd" skinid="ht_node" url="{node33}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="12.1036" pan="-83.2203" target="$fwd" skinid="ht_node" url="{node2}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point03" distance="4.0169" pan="2.12703" target="$fwd" skinid="ht_node" url="{node10}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3153037,-51.1617245,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipPx0hUsmJUw13ugK17OyjBC2YpywYs8k5WfhGlL!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node2" info="" latitude="-23.31530374" customnodeid="" longitude="-51.16172447" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="12.1036" pan="96.7797" target="$fwd" skinid="ht_node" url="{node1}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="7.47128" pan="-90.6993" target="$fwd" skinid="ht_node" url="{node3}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="9.99247" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3153046,-51.1616513,3a,75y,9.99h,90t/data=!3m4!1e1!3m2!1sAF1QipMsKUn3BF-uiE59sYIkgo2IiV8A-KUb1Zw_j6bj!2e10" heading="9.99247" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node3" info="" latitude="-23.31530456" customnodeid="" longitude="-51.16165131" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="7.47128" pan="99.2932" target="$fwd" skinid="ht_node" url="{node2}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="5.42538" pan="-88.1849" target="$fwd" skinid="ht_node" url="{node4}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point03" distance="2.75675" pan="50.1783" target="$fwd" skinid="ht_node" url="{node22}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3153115,-51.1615987,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipP-9YncLhMpW4odCEKa3QLdqimQ_3IhxqDXC-xy!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node4" info="" latitude="-23.31531150" customnodeid="" longitude="-51.16159872" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="5.42538" pan="81.8227" target="$fwd" skinid="ht_node" url="{node3}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="10.1414" pan="-90.4712" target="$fwd" skinid="ht_node" url="{node5}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3153123,-51.1614994,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipOiQwQJK789CpOcQaaSZdukV85TKgukVdSEQqXd!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node5" info="" latitude="-23.31531225" customnodeid="" longitude="-51.16149941" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="10.1414" pan="89.5288" target="$fwd" skinid="ht_node" url="{node4}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="3.30871" pan="1.14946" target="$fwd" skinid="ht_node" url="{node6}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152825,-51.1615001,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipNJkuovALcQ7tC1dKWC-23suYWigukND_AbpPVX!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node6" info="" latitude="-23.31528250" customnodeid="" longitude="-51.16150006" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="3.30871" pan="-178.851" target="$fwd" skinid="ht_node" url="{node5}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="10.7481" pan="89.0456" target="$fwd" skinid="ht_node" url="{node7}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point03" distance="2.05186" pan="2.13907" target="$fwd" skinid="ht_node" url="{node19}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152809,-51.1616053,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipMGAcIk4H4OVpJTlSlFy63NM5V_ykeUZnXN1B__!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node7" info="" latitude="-23.31528089" customnodeid="" longitude="-51.16160530" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="10.7481" pan="-90.9544" target="$fwd" skinid="ht_node" url="{node6}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="4.88231" pan="89.478" target="$fwd" skinid="ht_node" url="{node8}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node8">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152805,-51.1616531,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipOtZ-pdPXbXRbqgU8oGSJGOWF7eCUQQE9lUSmrY!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node8" info="" latitude="-23.31528049" customnodeid="" longitude="-51.16165311" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="4.88231" pan="-90.522" target="$fwd" skinid="ht_node" url="{node7}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="7.36248" pan="90" target="$fwd" skinid="ht_node" url="{node9}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node9">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152805,-51.1617252,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipMxiDbahPGJYVjjtwLucoLwFEBiMCUBox_tNBuh!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node9" info="" latitude="-23.31528049" customnodeid="" longitude="-51.16172521" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="7.36248" pan="-90" target="$fwd" skinid="ht_node" url="{node8}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="12.0924" pan="90" target="$fwd" skinid="ht_node" url="{node10}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node10">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152805,-51.1618436,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipP1fP5qTSYznMOsLUhXQIb9SHJZIYRcqZBJcozN!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node10" info="" latitude="-23.31528049" customnodeid="" longitude="-51.16184363" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="12.0924" pan="-90" target="$fwd" skinid="ht_node" url="{node9}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="4.0169" pan="-177.873" target="$fwd" skinid="ht_node" url="{node1}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point03" distance="5.69246" pan="81.9037" target="$fwd" skinid="ht_node" url="{node11}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point04" distance="1.5167" pan="-0.0385756" target="$fwd" skinid="ht_node" url="{node16}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node11">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152733,-51.1618988,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipM-UqxqA43n36CNJ0IZcu-1tgTNr94tPYS0efFI!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node11" info="" latitude="-23.31527328" customnodeid="" longitude="-51.16189882" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="5.69246" pan="-98.0964" target="$fwd" skinid="ht_node" url="{node10}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="3.4468" pan="4.99682" target="$fwd" skinid="ht_node" url="{node12}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point03" distance="5.6819" pan="-82.771" target="$fwd" skinid="ht_node" url="{node16}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node12">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152424,-51.1619018,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipMamCT68ydJfViuGeKrUeBViu3_O2VAOX-rYR0X!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node12" info="" latitude="-23.31524240" customnodeid="" longitude="-51.16190176" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="3.4468" pan="-175.003" target="$fwd" skinid="ht_node" url="{node11}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="1.48591" pan="59.3619" target="$fwd" skinid="ht_node" url="{node13}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point03" distance="4.13438" pan="-87.5337" target="$fwd" skinid="ht_node" url="{node15}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point04" distance="6.52985" pan="-114.605" target="$fwd" skinid="ht_node" url="{node16}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node13">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-64.1509" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152356,-51.1619143,3a,75y,295.85h,90t/data=!3m4!1e1!3m2!1sAF1QipNoGBHNM5noPgvHX_IFBwJ1cMUXzLZtRG_As0S4!2e10" heading="-64.1509" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node13" info="" latitude="-23.31523559" customnodeid="" longitude="-51.16191428" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="1.48591" pan="-184.789" target="$fwd" skinid="ht_node" url="{node12}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="2.63197" pan="59.482" target="$fwd" skinid="ht_node" url="{node14}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node14">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="213.073" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152487,-51.1619357,3a,75y,213.07h,90t/data=!3m4!1e1!3m2!1sAF1QipNbU3y8SUX-K4eGyVODNBv0XVaT7phjt2cLo2DP!2e10" heading="213.073" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node14" info="" latitude="-23.31524870" customnodeid="" longitude="-51.16193574" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="2.63197" pan="156.706" target="$fwd" skinid="ht_node" url="{node13}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node15">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="84.389" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152408,-51.1618613,3a,75y,84.39h,90t/data=!3m4!1e1!3m2!1sAF1QipP9_G6k03acMpqVKzpFu6C5579Xd5ZYnv9QbBZP!2e10" heading="84.389" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node15" info="" latitude="-23.31524080" customnodeid="" longitude="-51.16186131" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="4.13438" pan="176.855" target="$fwd" skinid="ht_node" url="{node12}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="2.81639" pan="20.0039" target="$fwd" skinid="ht_node" url="{node21}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node21">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="163.2" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152299,-51.1618364,3a,75y,163.2h,90t/data=!3m4!1e1!3m2!1sAF1QipNx6OFsRFX1YbAuKelOVTzBm8XnZ1anpnORH_Aj!2e10" heading="163.2" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node21" info="" latitude="-23.31522985" customnodeid="" longitude="-51.16183644" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="2.81639" pan="278.815" target="$fwd" skinid="ht_node" url="{node15}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="1.82575" pan="169.816" target="$fwd" skinid="ht_node" url="{node30}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node30">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node30/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="3.44568" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152135,-51.1618385,3a,75y,3.45h,90t/data=!3m4!1e1!3m2!1sAF1QipPmQBkHHjTHZJXYYI-kkzK9C2bdzP8I6XFbP-HQ!2e10" heading="3.44568" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node30" info="" latitude="-23.31521354" customnodeid="" longitude="-51.16183850" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="1.82575" pan="-169.938" target="$fwd" skinid="ht_node" url="{node21}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node16">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-8.8415" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152669,-51.1618436,3a,75y,351.16h,90t/data=!3m4!1e1!3m2!1sAF1QipNJvHVsxJjUrchwbABiyAtgZoHDmDvpuiw1gGcE!2e10" heading="-8.8415" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node16" info="" latitude="-23.31526685" customnodeid="" longitude="-51.16184362" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="1.5167" pan="171.12" target="$fwd" skinid="ht_node" url="{node10}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="6.52985" pan="56.554" target="$fwd" skinid="ht_node" url="{node12}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point03" distance="5.6819" pan="88.3875" target="$fwd" skinid="ht_node" url="{node11}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point04" distance="9.53855" pan="-98.8415" target="$fwd" skinid="ht_node" url="{node17}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node17">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152669,-51.1617502,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipMljzd1g9N8AGBLF0soR0hrw90d8pT06s4X3cnn!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node17" info="" latitude="-23.31526685" customnodeid="" longitude="-51.16175021" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="9.53855" pan="90" target="$fwd" skinid="ht_node" url="{node16}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="13.2211" pan="-89.6242" target="$fwd" skinid="ht_node" url="{node18}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point03" distance="2.84282" pan="-57.8095" target="$fwd" skinid="ht_node" url="{node20}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node18">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node18/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-0.345846" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152661,-51.1616207,3a,75y,359.65h,90t/data=!3m4!1e1!3m2!1sAF1QipPE1PXZ8n7AyxFimOh0RW-mofrep1dZPFWGhJrL!2e10" heading="-0.345846" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node18" info="" latitude="-23.31526607" customnodeid="" longitude="-51.16162074" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="13.2211" pan="90.03" target="$fwd" skinid="ht_node" url="{node17}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="12.2487" pan="-89.3003" target="$fwd" skinid="ht_node" url="{node19}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node19">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node19/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152641,-51.1615008,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipNlv2_Ha0zpzh5sUGEZLIa8ASQ9cyWDiCWzRHmi!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node19" info="" latitude="-23.31526406" customnodeid="" longitude="-51.16150081" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="12.2487" pan="91.0456" target="$fwd" skinid="ht_node" url="{node18}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="2.05186" pan="-177.861" target="$fwd" skinid="ht_node" url="{node6}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node20">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node20/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152532,-51.1617266,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipNRVdNm_58ztIOMHYO9cmeFGx2oPkS8SBc9rQsI!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node20" info="" latitude="-23.31525323" customnodeid="" longitude="-51.16172665" datetime="" author="MGTOUR360GRAUS" comment="" tags="EDITADAS"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="2.84282" pan="122.191" target="$fwd" skinid="ht_node" url="{node17}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node22">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node22/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="5.56569" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152856,-51.1616687,3a,75y,5.57h,90t/data=!3m4!1e1!3m2!1sAF1QipP42wS1islZ6AX2q2mc_n1UDJUHoWiD6wGbbjDx!2e10" heading="5.56569" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node22" info="" latitude="-23.31528562" customnodeid="" longitude="-51.16166873" datetime="" author="MGTOUR360GRAUS" comment="" tags="2"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="2.75675" pan="-134.249" target="$fwd" skinid="ht_node" url="{node3}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="3.50974" pan="83.9783" target="$fwd" skinid="ht_node" url="{node23}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node23">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152793,-51.1617024,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipOe1MMoqNyV8QaH_F6hsDZp2fiOLBKiz-d7X7DU!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node23" info="" latitude="-23.31527928" customnodeid="" longitude="-51.16170240" datetime="" author="MGTOUR360GRAUS" comment="" tags="2"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="3.50974" pan="-101.587" target="$fwd" skinid="ht_node" url="{node22}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="3.30444" pan="89.9807" target="$fwd" skinid="ht_node" url="{node24}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point03" distance="3.69829" pan="-84.4962" target="$fwd" skinid="ht_node" url="{node27}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node24">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node24/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-3.83358" fovmode="2">
+      <start tilt="0" fov="117.015" pan="87.9073" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152793,-51.1617348,3a,75y,268.26h,90t/data=!3m4!1e1!3m2!1sAF1QipNeAMgUz8oGCZrtZeZ3KOkIyCoWfOhXdVSho_7K!2e10" heading="-3.83358" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node24" info="" latitude="-23.31527927" customnodeid="" longitude="-51.16173476" datetime="" author="MGTOUR360GRAUS" comment="" tags="2"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="3.30444" pan="-93.8529" target="$fwd" skinid="ht_node" url="{node23}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="4.21396" pan="2.30108" target="$fwd" skinid="ht_node" url="{node25}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point03" distance="3.53382" pan="88.4025" target="$fwd" skinid="ht_node" url="{node26}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node25">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node25/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="21.3458" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152416,-51.1617392,3a,75y,21.35h,90t/data=!3m4!1e1!3m2!1sAF1QipO7A1Di-SH1PZpgjb2G0ZaQnBBygo1mIKWxiwwd!2e10" heading="21.3458" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node25" info="" latitude="-23.31524159" customnodeid="" longitude="-51.16173917" datetime="" author="MGTOUR360GRAUS" comment="" tags="2"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="4.21396" pan="-152.52" target="$fwd" skinid="ht_node" url="{node24}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node26">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node26/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="50.0516" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152805,-51.1617693,3a,75y,50.05h,90t/data=!3m4!1e1!3m2!1sAF1QipMAUjiaUKMtP8e-uhV4_ZWuaVnOK7iiS6TzjHem!2e10" heading="50.0516" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node26" info="" latitude="-23.31528051" customnodeid="" longitude="-51.16176934" datetime="" author="MGTOUR360GRAUS" comment="" tags="2"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="3.53382" pan="-37.7123" target="$fwd" skinid="ht_node" url="{node24}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node27">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node27/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152761,-51.1616663,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipOe-Ip9Sr5EbZXv7YHsJsAxqK5Wiqb1CFDlIXz5!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node27" info="" latitude="-23.31527609" customnodeid="" longitude="-51.16166635" datetime="" author="MGTOUR360GRAUS" comment="" tags="2"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="3.69829" pan="95.5038" target="$fwd" skinid="ht_node" url="{node23}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="7.28849" pan="-89.292" target="$fwd" skinid="ht_node" url="{node28}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node28">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node28/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152753,-51.161595,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipPN_UMM-tNhnJxJUzXpVxuXukZ-FJdjOBHdk2Zb!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node28" info="" latitude="-23.31527528" customnodeid="" longitude="-51.16159498" datetime="" author="MGTOUR360GRAUS" comment="" tags="2"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="7.28849" pan="90.7081" target="$fwd" skinid="ht_node" url="{node27}"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point02" distance="7.36159" pan="-90.3462" target="$fwd" skinid="ht_node" url="{node29}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node29">
+    <input levelbias="0.400" width="2759" leveltilesize="510" overlap="1" levelingroll="0" leveltileurl="tiles/node29/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2759" levelbiashidpi="1.000" levelingpitch="0">
+      <level preload="0" width="2759" predecode="0" height="2759"/>
+      <level preload="0" width="1379" predecode="0" height="1379"/>
+      <level preload="0" width="689" predecode="0" height="689"/>
+      <level preload="1" width="344" predecode="1" height="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" fovstereographic="330" fovfisheye="360" fov="140" pan="360" scaletofit="1"/>
+    </view>
+    <userdata description="TORU VIRTUAL 360 GRAUS " streetviewlink="https://www.google.com/maps/@-23.3152757,-51.1615229,3a,75y,90t/data=!3m4!1e1!3m2!1sAF1QipO23aNpJdIzN3QTZJPH_0myBHpYgxfoSrAfGHzi!2e10" heading="0" copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." source="" title="Force One Academia - Londrina&#xa;" nodeid="node29" info="" latitude="-23.31527568" customnodeid="" longitude="-51.16152289" datetime="" author="MGTOUR360GRAUS" comment="" tags="2"/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" width="180" enabled="1" border="1" textalpha="1" backgroundalpha="1" textcolor="0x000000" wordwrap="1" height="20" bordercolor="0x000000" borderalpha="1" borderradius="1" background="1"/>
+      <polystyle backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot tilt="0" description="" title="Force One Academia - Londrina&#xa;" id="Point01" distance="7.36159" pan="89.6538" target="$fwd" skinid="ht_node" url="{node28}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" softedge="0" delay="none" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000" zoomfov="40" enabled="1" zoomafteroutfov="40" zoomoutpause="1" zoomafterinfov="140" zoomout="0"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0"/>
+    <control hideabout="0" lockedwheel="0" simulatemass="1" dblclickfullscreen="0" rubberband="0" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" lockedmouse="0" invertcontrol="1" lockedkeyboard="0" invertwheel="0" speedwheel="1" contextvr="1" contextprojections="0"/>
+  </panorama>
+  <masternode>
+    <userdata description="Tour Virtual 360 graus " copyright="Aviso de Proteção de Direitos Autorais – Imagens da MG Tour 360 Graus e Marcelo Carvalho Ribeiro&#xa;&#xa;As imagens produzidas e captadas pela empresa MG Tour 360 Graus (CNPJ 378.442.770/001-00) e pelo fotógrafo Marcelo Carvalho Ribeiro (CPF 042.592.249-9) são protegidas por direitos autorais, conforme as disposições da Lei nº 9.610, de 19 de fevereiro de 1998, que regulamenta os direitos autorais no Brasil.&#xa;&#xa;A proteção de direitos autorais confere ao autor da obra, neste caso, ao fotógrafo e à empresa responsável, exclusividade sobre o uso, reprodução e distribuição das imagens. Isso significa que qualquer reprodução, divulgação ou utilização das imagens sem a devida autorização expressa da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro configura infração à legislação brasileira.&#xa;&#xa;Conforme estipulado no artigo 28 da Lei de Direitos Autorais (Lei nº 9.610/98), o uso indevido das imagens sem consentimento pode resultar em sanções civis e criminais, incluindo:&#xa;&#xa;Ação de indenização por danos materiais e morais;&#xa;Multas por uso não autorizado;&#xa;Processos judiciais para cessar a violação dos direitos autorais.&#xa;Além disso, conforme o Código Civil Brasileiro, a violação de direitos autorais é passível de reparação por perdas e danos. O uso indevido de qualquer imagem da MG Tour 360 Graus e de Marcelo Carvalho Ribeiro sem o devido consentimento poderá resultar em cobranças pelo uso não autorizado, de acordo com o valor da obra e a extensão da violação, com base nos parâmetros estabelecidos pela legislação brasileira.&#xa;&#xa;Portanto, fica expressamente proibido o uso, reprodução ou distribuição das imagens pertencentes à MG Tour 360 Graus e Marcelo Carvalho Ribeiro sem autorização prévia por escrito. Caso deseje utilizar qualquer imagem, entre em contato com a empresa para formalizar a devida licença de uso.&#xa;&#xa;O não cumprimento dessas diretrizes poderá resultar em ações legais, conforme a legislação de direitos autorais vigente no Brasil.&#xa;&#xa;Respeite os direitos autorais e contribua para um ambiente mais justo e respeitoso no uso da criação intelectual.&#xa;&#xa;MG Tour 360 Graus e Marcelo Carvalho Ribeiro – Todos os direitos reservados." title="Force One Academia - Londrina&#xa;" author="MG TOUR 360 GRAUS " comment="" tags=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
